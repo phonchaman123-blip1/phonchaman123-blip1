@@ -23,7 +23,7 @@ Robotics Engineering student at **KMUTNB** (King Mongkut's University of Technol
 | [RideBox](https://github.com/phonchaman123-blip1/ridebox) | Web app for a pedal-powered energy storage kit (startup competition) | Flask, SQLAlchemy, Docker |
 | 💵 [Thai Banknote Detector](https://github.com/phonchaman123-blip1/thai-banknote-detector) | Real-time Thai banknote detection using HSV segmentation, contours and perspective transform | Python, OpenCV |
 | [TurtleBot3 Simulation](https://github.com/phonchaman123-blip1/Turtlebot3_gazebo) | Robot control in a simulated environment | ROS2, Gazebo |
-| [Computer_interface(java language)](https://github.com/phonchaman123-blip1/Turtlebot3_gazebo) | Robot control in a simulated environment | ROS2, Gazebo |
+| [Computer_interface(java language)](https://github.com/phonchaman123-blip1/) 
 
 
 ## 📫 Contact
